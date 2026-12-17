@@ -1,0 +1,11 @@
+/renders/
+/output/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.f3d
+*.f3z
+*.stl
+*.3mf
+.env
+.env.*

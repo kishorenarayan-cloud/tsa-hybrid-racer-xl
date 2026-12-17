@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "axes": "Fusion XYZ = longitudinal, vertical, transverse. Width runs along Z. Use track stance for national height checks.",
+  "baseline": {
+    "name": "Wedge XL - Assembly",
+    "version": 9,
+    "lineage_sha256": "5f0e2463c870aaf0ddc5046102e78326d19af5e5efe2b13e72149aac9041d8a6",
+    "linked_lineages_sha256": {
+      "Wedge - Angle Pin": "2f98feeea3d06e41eafedf59a4a55154af20d915a3704bd69fa1afd132edb849",
+      "Wedge - Carrier": "69e790b0876089a6e4482003baa203853721722228b92bc989108d93f2ba7c09",
+      "Wedge - Chassis": "17f513773046a42caeaa91f36689d7317b7242b9b800fd993679e3c30cc8a669",
+      "Wedge - Guide Follower": "086b8d6254188cefa3e14af010c6fd185308c67094f3767c526368cea4f22ffd",
+      "Wedge - Nose": "37976b1cc3fa6164be32011a1a3e5d24284aa1be5bff50af6d345ab91a91ba6c",
+      "Wedge - Pivot Pin": "0de9d052606989911baa2fb43f67f68f2a9be973d7c293d0faa2133be6a886ef",
+      "Wedge - Side Left": "31f70ccbd89a83f32ecd198b6cd4a407a5c390d3f39aced1929a1e42ef44dd89",
+      "Wedge - Side Right": "4eab8f3185db51c1e21043139687936e75e95818e502a337a5463b4d904565c4"
+    },
+    "occurrence_count": 32,
+    "solid_count": 43,
+    "bounds_mm": [[-6.742176, 0, -69.85], [250.883345, 103.588102, 69.85]],
+    "volume_mm3": 271833.146312,
+    "tilted_rear_down_deg": 15,
+    "linked_versions": {
+      "Wedge - Angle Pin": 6,
+      "Wedge - Carrier": 5,
+      "Wedge - Chassis": 9,
+      "Wedge - Guide Follower": 3,
+      "Wedge - Nose": 7,
+      "Wedge - Pivot Pin": 5,
+      "Wedge - Side Left": 7,
+      "Wedge - Side Right": 7
+    },
+    "source": "output/wedge_v9/checks/cloud_reopened.json (assembly, occurrences, linked_files, bounds, volume_cm3). Both guide occurrences use one reference."
+  },
+  "tolerances": {
+    "bounds_mm": 0.002,
+    "volume_mm3": 0.2,
+    "joint_deg": 0.01,
+    "source": "cad/wedge_v9.py release() and joint_test(). CAD comparison tolerances only."
+  },
+  "national_limits": {
+    "vehicle_max_lwh_mm": [600, 300, 300],
+    "visible_team_id_mm": [30, 30],
+    "guide_height_max_mm": 15,
+    "guide_both_ends_fixed": true,
+    "solar_panel_max_w": 3.2,
+    "motor_max_vdc": 3,
+    "race_power": "Two supplied AA cells only. Keep one unmodified panel and one unmodified motor installed.",
+    "controls": "SPDT source selector and normally closed start button in the battery branch.",
+    "source": "reference/Hybrid_Racer_XL_Rules.pdf, national HS 2027–28 pp. 246–249 and 256–257. TSA Competition Updates, Hybrid Racer XL, 2026-12-02.",
+    "challenge_2027": {
+      "rear_hitch": true,
+      "tow_line_in": 36,
+      "weight_oz": 5,
+      "continuous_track_contact": true,
+      "source": "TSA Themes and Problems, 2027 Hybrid Racer XL. See output/wedge_v9/NATIONAL.md."
+    }
+  },
+  "measured_hardware": {
+    "physical_measurements_mm": null,
+    "source": "No independent caliper record in NEW_CHAT_PROMPT.md or output/wedge_v9/VERIFICATION.md. Confirm actual hardware before finalizing fits."
+  },
+  "supplied_cad": {
+    "motor": {"model": "Mabuchi v5", "can_od_mm": 24, "shaft_od_mm": 2, "shaft_probe_length_mm": 45},
+    "battery_holder": {"model": "BH-321", "lwh_mm": [57, 32, 15.7]},
+    "selector": {"model": "SPDT SS12F15", "installed_xyz_size_mm": [19.6, 5.5, 12.8]},
+    "button": {"model": "PBS-110", "installed_xyz_size_mm": [27.2, 9.8, 9.8]},
+    "source": "NEW_CHAT_PROMPT.md, Exact supplied hardware and rear mounts. Switch extents from baseline occurrence bounds. Shaft probe from cad/wedge_v9.py mechanical(). Verify contact behavior and ratings separately."
+  },
+  "manufacturer_nominals": {
+    "solar_panel": {"sku": "37942", "lwh_mm": [265.91, 126.21, 3], "rated_v": 2.9, "rated_a": 1.1, "lead_length_mm": 203.2},
+    "motor": {"sku": "54428", "can_od_mm": 24.2, "shaft_od_mm": 2},
+    "axle_length_mm": 139.7,
+    "gear_diametral_pitch_per_in": 32,
+    "source": "reference/pitsco_hardware.md, Pitsco Ray Catcher kit 21211, solar panel 37942, Motor 280 54428 and gear font 25300. Check actual parts against both motor diameters."
+  },
+  "provisional": {
+    "axle_od_mm": 3.175,
+    "front_wheel": {"od_mm": 34.25, "overall_width_mm": 11.5},
+    "rear_wheel": {"bare_od_mm": 39.2, "overall_width_mm": 15.4, "radial_tread_mm": 0.5},
+    "gears": {"pinion_teeth": 10, "driven_teeth": 40, "face_mm": 6.35},
+    "guide_probe_od_mm": 0.6,
+    "guide_probe_heights_mm": [3, 3.5, 4, 5, 7.5, 10, 12.5, 15],
+    "source": "reference/pitsco_hardware.md, kit-wheel and gear mapping. cad/wedge_v9.py mechanical() uses these test envelopes. Probe diameter and sample heights are assumptions."
+  },
+  "design_targets": {
+    "wheelbase_mm": 160,
+    "front_track_mm": 128.2,
+    "rear_track_mm": 124.3,
+    "sleeve_end_gap_mm": 0.2,
+    "nylon_sleeves": {"count": 4, "length_mm": 25.4, "od_mm": 6.35, "id_mm": 3.175, "source": "NEW_CHAT_PROMPT.md, Four combined nylon bearing/spacers. User-specified sizes."},
+    "axle_seat_bore_mm": 6.7,
+    "gear_center_distance_mm": 19.84375,
+    "motor_cradle_id_mm": 24.6,
+    "pivot_axis_x_mm": 120,
+    "pivot_height_mm": 60,
+    "pivot_od_mm": 5.8,
+    "pivot_bore_mm": 6.6,
+    "tilt_positions_deg": [-15, 0, 15],
+    "tilt_step_deg": 2.5,
+    "button_access_probe_od_mm": 12,
+    "alternate_button_approach_deg": 15,
+    "source": "cad/wedge.py parameters(), cad/wedge_v9.py tune(), mechanical() and joint_test(). Pivot height uses chassis coordinates, independent of track pitch."
+  },
+  "reference_clearances_mm": {
+    "carrier_frame": 0.8,
+    "carrier_windshield": 0.65,
+    "solar_panel_body": 1.17,
+    "pivot_radial": 0.4,
+    "wheel_body": 1.5,
+    "rear_tire_frame_with_inward_float": 0.75,
+    "driven_gear_sleeve": 2,
+    "selector_lever": 0.79,
+    "angled_button_access": 0.94,
+    "cell_removal": 0.25,
+    "tow_line_frame": 0.34,
+    "tow_line_panel": 2.58,
+    "source": "output/wedge_v9/VERIFICATION.md, output/wedge_v9/checks/fit.json and output/wedge_v9/checks/service.json. Rounded v9 comparisons only. Straight rear button access is obstructed at 12.5 and 15 degrees rear down."
+  }
+}
