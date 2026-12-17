@@ -30,6 +30,21 @@ The report groups solid bodies by installed occurrence path. Assembly bounds are
 
 Static interference includes printed parts against each other and all installed hardware, with coincident faces excluded. A skipped check establishes no clearance. The separate v9 sweep, guide, wheel, gear, switch, cell removal and tow-line checks remain in the original workspace in `cad/wedge_v9.py` and `output/wedge_v9/checks/{fit,service,joint_drive}.json`. Historical build scripts can write to cloud files. Keep them separate from inspections.
 
+## Visual geometry review
+
+Use the four PNGs and JSON from one run per design state. Confirm the source version, pose, visible parts and image hashes before comparing. Reuse an existing capture when these match. Check the changed interfaces in the images and verify any suspected clash against the solids.
+
+| View | Check |
+| --- | --- |
+| Isometric | Look for steps between the nose and sides, protruding supports, fenders crossing seams and abrupt changes at the hinge roots. |
+| Front | Check the guide centerline, left and right wheel spacing, nose alignment and the two pivot supports. |
+| Top | Check the panel centerline and overhang. Use a separately identified open view for the hitch, battery bay, motor, switch and pin path when the roof hides them. |
+| Side | Compare the roof profile at the same angle. Check the wheel arches, switch opening, pin grip, rear button approach and tow-line exit. |
+
+The v9 side view at 15° rear-down shows the roof extending 30.2 mm behind the button. The v9 release sweep in `output/wedge_v9/checks/fit.json` found that straight access with a 12 mm probe was blocked at 12.5° and 15°. Approaching 15° upward left 0.94 mm at worst. Check actual finger access on the prototype. A hidden panel in v10 exposes the interior but cannot demonstrate roof clearance.
+
+For a changed part, rerun the affected clearance and motion checks on the isolated copy. Report visual findings, measured gaps, skipped checks and physical tests separately.
+
 ## Branching for a future comparison
 
 Start each independent experiment at the same known-good tag. For example, from a clean checkout use
