@@ -1,0 +1,105 @@
+{
+  "status": "passed",
+  "target_scope": "read-only installed Wedge assembly including linked parts and hardware",
+  "git": {
+    "revision": "3d3d519d7f0e7975ee40fc64480353cddb9365ea",
+    "state": "clean"
+  },
+  "fusion_version": "2707.1.23",
+  "occurrence_count": 32,
+  "solid_count": 43,
+  "bounds_mm": [
+    [
+      -6.742176,
+      -0.0,
+      -69.85
+    ],
+    [
+      250.883345,
+      103.588102,
+      69.85
+    ]
+  ],
+  "volume_mm3": 271833.146311672,
+  "modeled_mass_kg": 2.133890199,
+  "checks": {
+    "static_interference": {
+      "status": "passed",
+      "scope": "all installed solid bodies, including hidden hardware",
+      "bodies": 43,
+      "coincident_faces": false,
+      "pairs": []
+    },
+    "release_geometry": {
+      "status": "passed",
+      "differences": []
+    },
+    "installed_vs_v9": {
+      "status": "passed",
+      "differences": []
+    },
+    "dynamic_fit": {
+      "status": "skipped",
+      "reason": "Separate Wedge release checks in cad/wedge_v9.py",
+      "scope": [
+        "panel sweep",
+        "wheels and gears",
+        "guide wire",
+        "switches and battery service",
+        "tow-line exit"
+      ]
+    },
+    "source_unchanged": {
+      "status": "passed",
+      "modified_after": false
+    }
+  },
+  "session": {
+    "documents_before": 0,
+    "documents_after": 0,
+    "active_restored": true,
+    "owned_closed": true
+  },
+  "source": {
+    "name": "Wedge XL - Assembly",
+    "version": 9,
+    "lineage_sha256": "5f0e2463c870aaf0ddc5046102e78326d19af5e5efe2b13e72149aac9041d8a6",
+    "linked_versions": {
+      "Wedge - Nose": 7,
+      "Wedge - Side Right": 7,
+      "Wedge - Chassis": 9,
+      "Wedge - Guide Follower": 3,
+      "Wedge - Carrier": 5,
+      "Wedge - Pivot Pin": 5,
+      "Wedge - Side Left": 7,
+      "Wedge - Angle Pin": 6
+    }
+  },
+  "material_basis": "Fusion Steel on all 43 solids. This cannot estimate the physical build weight.",
+  "views_sha256": {
+    "iso.png": "9ceb6656bc7f5ae71266a62910785ee5158e30b9570ee510fd74e02b2acca030",
+    "top.png": "977ffc389ceeefd5f3243fe9cd37aefe89ba6af5fa4c7de049afc17a8956fb9c",
+    "front.png": "c61f7b4a6276cfbcc411729a6585dad299067f5bd12c687ccd53daf3f3c7eadd",
+    "side.png": "89938789c728d8c682786cfd2b35dc4c58a5a132323bd2ddd3d22a683da808b3"
+  },
+  "samples": {
+    "clean_runs": 2,
+    "same_geometry_and_view_hashes": true,
+    "remaining_documents": 0,
+    "overlap_exit_code": 1,
+    "overlap_pair": {
+      "one": "Base:1/Base",
+      "two": "Block:1/Block",
+      "volume_mm3": 320.0000000000003
+    }
+  },
+  "cloud_comparison": {
+    "version": 10,
+    "same_installed_bodies_and_bounds": true,
+    "static_interference": "passed",
+    "hidden": [
+      "Ray Catcher solar panel:1"
+    ],
+    "full_fit": "skipped"
+  }
+}
