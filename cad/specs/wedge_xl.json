@@ -429,6 +429,21 @@
       ],
       "brace_x": 155.5,
       "ear": 1.8
+    },
+    "hitch": {
+      "offset": 36,
+      "root_x": 247,
+      "tip_x": 266,
+      "width": 11,
+      "throat": 5.2,
+      "lip": 2.7,
+      "z": [
+        17.5,
+        22.5
+      ],
+      "bevel": 1.8,
+      "mouth": 3.0,
+      "source": "V2 right recovery hook. Line enters laterally and seats against the back of the J. Verify loop/knot diameter."
     }
   }
 }
