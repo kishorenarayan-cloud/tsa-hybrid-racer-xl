@@ -14,8 +14,9 @@ c20d01a shell
 707d55c fixtures
 74fb5bd assemble and verify
 092e495 Flat motor feet, internal rail vents and retaining lips
+6fa3eca Installed centers, persistent colors and service probes
 ## IN PROGRESS
-Retest changes on next integrated build.
+Run V2 CLI next. First draft static and envelopes passed, 0 to +30 only, previous results superseded.
 ## NEXT STEPS
 1. Run python3 scripts/build_v2.py. Compare installed print centers to STL signed centroids.
 2. Review 4 views, hinge motion, service probes, guides, gears, printing, then archive and publish.
@@ -26,7 +27,7 @@ Rejected reusing the old friction pins or assuming 30° downward travel through 
 ## Open risks
 First draft passed static and size. Supersede its incorrect mass split (temporary bodies gave zero centers).
 INCOMPLETE full service, second print audit, loaded towing, gear mesh and physical tests.
-UNPUSHED: main, 092e495 (plus this handoff)
+UNPUSHED: main, 6fa3eca (plus this handoff)
 Checks: python3 scripts/run_fusion_build.py wedge for old release only. Revert with git revert <hash>.
 Prior agent limits interrupted V2. Draft files recovered, user requested continuation. No Fusion changes.
 Pinned source output/wedge_v9/Wedge_XL_v9.f3d. Never save/close user's modified live Wedge document.
