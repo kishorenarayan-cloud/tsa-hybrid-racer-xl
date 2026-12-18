@@ -1,0 +1,153 @@
+{
+  "geometry_git": "117408990657f052b42505e4fad4cd0b792fc465",
+  "joint_git": "fb3636c96bd7419a894f174743adfe1df956a18d",
+  "cloud_name": "Wedge XL V2 - bfdcad",
+  "version": 1,
+  "external_references": 0,
+  "occurrence_count": 26,
+  "solid_count": 37,
+  "balance": {
+    "v9": {
+      "grams": 373.08,
+      "printed_g": 148.58,
+      "rear_pct": 56.96,
+      "front_pct": 43.04
+    },
+    "v2": {
+      "grams": 304.8,
+      "printed_g": 80.3,
+      "rear_pct": 62.37,
+      "front_pct": 37.63
+    }
+  },
+  "solid_pla_g": {
+    "Backbone": 50.663,
+    "Solar tray": 7.695,
+    "Motor slide": 2.813,
+    "Shell": 19.129
+  },
+  "hinge_delta_g": 6.46,
+  "checks": {
+    "static_interference": {
+      "status": "passed",
+      "scope": "all installed solid bodies, including hidden hardware",
+      "bodies": 37,
+      "coincident_faces": false,
+      "pairs": []
+    },
+    "three_envelopes": {
+      "status": "passed"
+    },
+    "travel": {
+      "status": "passed",
+      "negative_blocked": true,
+      "negative_limit_deg": 0,
+      "reason": "Flat seat. Release the front tab to lift."
+    },
+    "continuous_envelope": {
+      "status": "passed",
+      "upper_lwh_mm": [
+        311.2882810447114,
+        139.7,
+        287.0882810447114
+      ]
+    },
+    "wire": {
+      "status": "passed",
+      "gaps_mm": {
+        "3": 0.78842,
+        "3.5": 1.27983,
+        "4": 1.77123,
+        "5": 2.75404,
+        "7.5": 3.2,
+        "10": 3.2,
+        "12.5": 3.2,
+        "15": 0.7375
+      }
+    },
+    "service": {
+      "status": "incomplete",
+      "reason": "Need physical latch, lead slack, full switch stroke, loaded towing and cell extraction."
+    },
+    "lift_after_release": {
+      "status": "passed",
+      "tray_frame_shell_overlap_mm3": {
+        "2.5": 0.0,
+        "5.0": 0.0,
+        "7.5": 0.0,
+        "10.0": 0.0,
+        "12.5": 0.0,
+        "15.0": 0.0,
+        "17.5": 0.0,
+        "20.0": 0.0,
+        "22.5": 0.0,
+        "25.0": 0.0,
+        "27.5": 0.0,
+        "30.0": 0.0
+      },
+      "exclusion": "First step requires manual tab flex. Verify elastic travel on the print."
+    },
+    "battery_opening": {
+      "status": "passed",
+      "gaps_mm": {
+        "AA cell A": 2.95,
+        "AA cell B": 2.95
+      },
+      "scope": "Printed parts and opened roof. Holder spring and lead travel require a bench test."
+    },
+    "rear_probes": {
+      "status": "passed",
+      "gaps_mm": {
+        "PBS110 Start Button": 10.1,
+        "SPDT SS12F15": 6.0
+      }
+    },
+    "tow_exit": {
+      "status": "passed",
+      "straight_free_span_mm": 0.65,
+      "nominal_weight_to_line_lateral_gap_mm": 22.7,
+      "scope": "Straight exit after the hook only. Loop retention, yaw, swing and continuous track contact unverified."
+    },
+    "joint": {
+      "status": "passed",
+      "bounds_error_mm": {
+        "15.0": 0.0,
+        "30.0": 0.0,
+        "0": 0.0
+      },
+      "range_deg": [
+        0,
+        30.0
+      ]
+    },
+    "open_interference": {
+      "status": "passed",
+      "scope": "all installed solid bodies, including hidden hardware",
+      "bodies": 37,
+      "coincident_faces": false,
+      "pairs": []
+    },
+    "negative_30": {
+      "status": "failed",
+      "action": "Fusion joint limited to 0 to +30 degrees"
+    },
+    "mesh": {
+      "status": "passed",
+      "rear_percent": 62.373
+    },
+    "visual_review": {
+      "status": "passed",
+      "scope": "Complete projected car in all four views, stand-off for rear controls, centered slots, panel alignment and open roof."
+    },
+    "physical": {
+      "status": "incomplete",
+      "scope": "Slicer support plan, hinge and shell flex, real controls, guide sag, scale readings, material receipts, track trials and loaded towing."
+    }
+  },
+  "notes": [
+    "The installed geometry exactly matched the source run after the motion correction. The corrected native joint was tested separately in Fusion.",
+    "The coupon stops alone were checked for contact at both 30 degree limits and overlap at 31 degrees.",
+    "6.46 g is the estimated hinge premium over a simplified fixed post mount. Model volumes assume solid PLA, not the kit CAD material.",
+    "The listed gear pair, motor fit and hardware mass assumptions need physical confirmation."
+  ]
+}

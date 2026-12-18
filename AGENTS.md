@@ -18,3 +18,11 @@ Run changed checks once. Avoid repeat scans. Commit each part and update HANDOFF
 Keep local CAD, renders, archives, and legacy untracked files private. Stage named workflow files only.
 Current decisions: independent V2 with a rear captive hinge, edge tray, box rails and offset hook.
 Use pre-v2 for rollback. A branch does not isolate Fusion cloud designs.
+V2 cloud Wedge XL V2 - bfdcad v1 is standalone with zero external references.
+V2 geometry is independent of the older inspection workflow. Specs live under the v2 key.
+Use python3 scripts/build_v2.py, then python3 scripts/check_v2_mesh.py renders/<run>.
+Check the generated archive with python3 scripts/build_v2.py --reopen renders/<run>/Wedge_XL_V2.f3d.
+Read cad/v2/PRINT.md for the coupon, motion limits, hand checks and fixture instructions.
+The installed hinge opens 0 to +30 degrees. The coupon alone allows ±30. No negative race travel.
+Use the installed centers for load estimates and confirm against the mesh moments and real scales.
+No cloud publication for a routine check. Add --publish only for an intended independent release.
