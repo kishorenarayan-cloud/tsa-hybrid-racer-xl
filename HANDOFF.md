@@ -7,8 +7,9 @@ Wedge XL - Assembly cloud v11 checkpoint saved from v10 plus the open 1.36° roo
 5f8c7ca Shorten frame and reuse the captive hinge with open panel bars
 a8032fd Clear motor strap passage and transfer compact parts into Wedge
 b38e01a Validate compact motion and mesh before updating the pinned assembly
+74c7a5f Record saved Wedge assembly v12 and prototype checks
 ## IN PROGRESS
-Review the finish and service path on the revised trial, then apply only passing geometry to Wedge XL v11.
+Completed v12 cloud and local release. No further CAD work pending. Physical prototype required.
 ## NEXT STEPS
 1. Trial the compact frame and two-bar edge cradle on a local archive copy.
 2. Check hardware, guides, battery, latch, controls, towing, travel, images and STL topology.
@@ -18,5 +19,5 @@ Retain v9 faceted nose, filled windows, squiggle followers and hardware location
 Pivot at three-quarters of panel length. Limit opening before the descending rear edge obstructs the button.
 ## Open risks
 INCOMPLETE compact CAD, physical print, spring, button, wiring and towing checks.
-UNPUSHED: main, b38e01a (plus this handoff)
+UNPUSHED: main, 74c7a5f (plus this handoff)
 Checks: see scripts/build_compact.py once implemented. git revert <hash> for code, restore v11 for Fusion.
