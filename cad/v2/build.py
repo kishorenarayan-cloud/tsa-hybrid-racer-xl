@@ -75,6 +75,7 @@ def build_v2(job):
             checkpoint('assembly')
             doc,d=new_design(app,owned)
             occ,joint=assemble(d,parts,groups,refs,s)
+            r['print_centers_x']={n:occ[n].bRepBodies.item(0).physicalProperties.centerOfMass.x*10 for n in parts}
             checkpoint('assembled')
         assert doc==app.activeDocument and not doc.dataFile
         bodies=measure(d,r)
@@ -84,6 +85,8 @@ def build_v2(job):
         if not job['reopen']:
             checkpoint('motion')
             review_v2(s,r,parts,groups,h,original,moved,hardware)
+            checkpoint('access')
+            service_v2(s,r,parts,groups,out,app,doc,joint)
             checkpoint('export')
             if not r['checks']['static_interference']['pairs']:
                 target=out/'Wedge_XL_V2.f3d'

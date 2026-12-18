@@ -82,22 +82,28 @@ def add_part(design,name,bodies,original=None):
     try:
         for i,b in enumerate(bodies):
             body=comp.bRepBodies.add(orient(b),base)
-            body.name=original[i].name if original else name
-            if original:
-                base_color=original[i].appearance
-                if base_color:
-                    ap=design.appearances.itemByName(base_color.name)
-                    body.appearance=ap or design.appearances.addByCopy(base_color,base_color.name)
-            else:
-                rgb={'Shell':(184,190,197),'Backbone':(41,50,58),'Motor slide':(34,100,163),
-                     'Solar tray':(151,162,172)}[name]
-                ap=design.appearances.addByCopy(body.appearance,'V2 '+name)
-                for prop in ap.appearanceProperties:
-                    if prop.objectType==ac.ColorProperty.classType() and 'color' in prop.id.lower():
-                        prop.value=ac.Color.create(*rgb,255)
-                body.appearance=ap
     finally:
         base.finishEdit()
+    available=list(comp.bRepBodies)
+    assert len(available)==len(bodies)
+    for i,b in enumerate(bodies):
+        expected=mm_box(orient(b).preciseBoundingBox)
+        body=min(available,key=lambda v:sum(abs(a-c) for q,r in zip(mm_box(v.preciseBoundingBox),expected) for a,c in zip(q,r)))
+        available.remove(body)
+        body.name=original[i].name if original else name
+        if original:
+            base_color=original[i].appearance
+            if base_color:
+                ap=design.appearances.itemByName(base_color.name)
+                body.appearance=ap or design.appearances.addByCopy(base_color,base_color.name)
+        else:
+            rgb={'Shell':(184,190,197),'Backbone':(41,50,58),'Motor slide':(34,100,163),
+                 'Solar tray':(151,162,172)}[name]
+            ap=design.appearances.addByCopy(design.appearances.itemByName('V2 Backbone') or body.appearance,'V2 '+name)
+            for prop in ap.appearanceProperties:
+                if prop.objectType==ac.ColorProperty.classType() and 'color' in prop.id.lower():
+                    prop.value=ac.Color.create(*rgb,255)
+            body.appearance=ap
     return occ
 
 
