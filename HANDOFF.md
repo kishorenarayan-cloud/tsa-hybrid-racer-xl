@@ -1,0 +1,18 @@
+# Wedge V2 · independent lightweight prototype
+Goal: build and validate the V2 chassis, captive rear hinge and removable shell on locked v9 hardware.
+## DONE
+2578f6e tagged pre-v2 on main, pushed. Existing legacy files were already untracked and remain local.
+d3f3a00 agents-md
+## IN PROGRESS
+cad/v2/core.py next. Parallel hinge, shell and deck modules underway.
+## NEXT STEPS
+1. Finish shared BRep helpers, hinge and chassis. Keep kit copies unchanged except for placement.
+2. Add motor saddle, hook, guides, shell and controls. Run checks and save local archive and prints.
+3. Verify poses, mass split, solid overlaps, visual views, print limitations and write release notes.
+## Decisions
+Separate isolated hardware copies. Panel bottom 56 mm, front rises, hinge at rear. No old tilt towers.
+Rejected reusing the old friction pins or assuming 30° downward travel through a seated tray.
+## Open risks
+INCOMPLETE V2 build, coupon, loaded tow, gear mesh, wire, mass assumptions and access.
+UNPUSHED: main, d3f3a00 (plus this handoff)
+Checks: python3 scripts/run_fusion_build.py wedge for old release only. Revert with git revert <hash>.
