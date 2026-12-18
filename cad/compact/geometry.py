@@ -40,6 +40,8 @@ def frame_and_slide(s,src):
                        *sides(sign,*limits)))
         cut(f,poly([tuple(q) for q in c['hood_cut']],*sides(sign,46,55)))
     slide=motor_mount(s,f)
+    # Leave the moving tie a clear exit through the transverse web.
+    cut(f,box(*c["tie_passage"]))
     return solid(f,'short frame'),slide
 
 
@@ -48,9 +50,7 @@ def compact_door(s,source,sign):
     b=copy(source)
     if sign<0:
         join(b,box(*(v for pair in c['pin_hole_plug'] for v in pair)))
-    # Reduce the inside only, keeping the old locating pads, flange and outer facets.
-    for a,z in [(4,49),(61,110),(122,136),(157,211)]:
-        cut(b,box(a,z,*sides(sign,53.4,53.7+c['side_lighten']),0,60))
+    # Keep the original flat bed face and glue lands.
     return solid(b,'door')
 
 
@@ -118,9 +118,10 @@ def cradle(s,frame):
     arm=tip+h['spring_t']
     join(frame,box(lo,hi,-arm,-R,shoulder,shoulder+k['catch_w']))
     join(carrier,box(lo,hi,-outer,-R,floor,high-k['under_gap']))
-    join(frame,box(lo,hi,-arm,-tip,shoulder,clip_z+h['release_h']))
     clip_z=high-k['under_gap']+g
-    join(frame,endpoly([(-arm,clip_z),(-outer+k['hook_lap'],clip_z),
+    thumb=clip_z+k['thumb_height']
+    join(frame,box(lo,hi,-arm,-tip,shoulder,thumb))
+    join(frame,endpoly([(-arm,clip_z),(-outer+k['catch_lap'],clip_z),
                        (-tip,clip_z+k['hook_ramp']),(-arm,clip_z+k['hook_ramp'])],lo,hi))
-    join(frame,box(lo,hi,-arm-k['tip_overhang'],-tip,clip_z+h['release_h']-1,clip_z+h['release_h']))
+    join(frame,box(lo,hi,-arm-k['tip_overhang'],-tip,thumb-1,thumb))
     return solid(carrier,'open cradle'),cfg
