@@ -21,6 +21,10 @@ def print_sets(app,owned,out,parts,h,s):
           'Shell':[parts['Shell']],'Motor_slide':[parts['Motor slide']],
           'Test_hinge':[h['coupon_base'],h['coupon_leaf']]}
     jobs.update({n:[v] for n,v in fixtures(s).items()})
+    return export_stls(app,owned,out,jobs)
+
+
+def export_stls(app,owned,out,jobs):
     doc,d=new_design(app,owned)
     d.designType=af.DesignTypes.DirectDesignType
     files={}
