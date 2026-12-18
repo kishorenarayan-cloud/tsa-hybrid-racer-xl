@@ -8,8 +8,9 @@ d3f3a00 agents-md
 42dd9b0 chassis
 7a6e14e motor-mount
 07623c8 hitch
+89c7347 guides
 ## IN PROGRESS
-Hook joined frame, offset +36. Guides next.
+Guides joined, mark wire heights pending full install. Next shell.
 ## NEXT STEPS
 1. Finish shared BRep helpers, hinge and chassis. Keep kit copies unchanged except for placement.
 2. Add motor saddle, hook, guides, shell and controls. Run checks and save local archive and prints.
@@ -19,7 +20,7 @@ Separate isolated hardware copies. Panel bottom 56 mm, front rises, hinge at rea
 Rejected reusing the old friction pins or assuming 30° downward travel through a seated tray.
 ## Open risks
 INCOMPLETE V2 build, coupon, loaded tow, gear mesh, wire, mass assumptions and access.
-UNPUSHED: main, 07623c8 (plus this handoff)
+UNPUSHED: main, 89c7347 (plus this handoff)
 Checks: python3 scripts/run_fusion_build.py wedge for old release only. Revert with git revert <hash>.
 Prior agent limits interrupted V2. Draft files recovered, user requested continuation. No Fusion changes.
 Pinned source output/wedge_v9/Wedge_XL_v9.f3d. Never save/close user's modified live Wedge document.
