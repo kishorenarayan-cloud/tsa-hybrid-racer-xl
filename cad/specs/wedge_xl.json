@@ -787,5 +787,217 @@
       },
       "source": "Optional V2 bench fixtures in mm. Tire seats span both nominal tracks. Check the spring-scale hook against the larger hole before printing."
     }
+  },
+  "compact": {
+    "checkpoint": 11,
+    "old_parts": [
+      "Wedge - Chassis",
+      "Wedge - Carrier",
+      "Wedge - Pivot Pin",
+      "Wedge - Angle Pin",
+      "Wedge - Side Left",
+      "Wedge - Side Right",
+      "Removable silicone pivot collar - fit reference"
+    ],
+    "hinge": {
+      "pivot_x": 184.5,
+      "pivot_z": 54,
+      "hinge_limit_deg": 15,
+      "panel_center_x": 118,
+      "panel_bottom": 61.5,
+      "deck_half_w": 51.5,
+      "deck_y": 50.15,
+      "deck_depth": 5.0,
+      "deck_z": 43.2,
+      "post_base_z": 28.0,
+      "post_w": 4.6,
+      "front_x": 92.9,
+      "front_w": 3.6,
+      "seat_post_w": 3.2,
+      "spring_t": 1.45
+    },
+    "carrier": {
+      "x_front": 62,
+      "width": 7,
+      "cross_depth": 2.3,
+      "under_gap": 0.6,
+      "rail_y": 36,
+      "rail_width": 3.4,
+      "rail_height": 2.9,
+      "edge_pad": 5.5,
+      "clip_gap": 0.18,
+      "hook_t": 1.2,
+      "hook_lap": 0.75,
+      "clip_top_gap": 0.23,
+      "hook_ramp": 1.2,
+      "stud_x": 179.7,
+      "stud_width": 3.1,
+      "catch_w": 1.65,
+      "spring_len": 13,
+      "cutback": 2.2,
+      "seat_z": 53,
+      "lateral_fit": 0.35,
+      "latch_travel": 1.3,
+      "tip_overhang": 1.6
+    },
+    "frame": {
+      "root_top": 31,
+      "tower_range": [
+        97,
+        140
+      ],
+      "old_saddle_range": [
+        150.25,
+        203.5
+      ],
+      "motor_window_half": 13,
+      "bridge_half": 6.5,
+      "guide_boss": [
+        187.6,
+        205,
+        23.4,
+        28.5
+      ],
+      "guide_bore": [
+        195,
+        3.1,
+        3.15
+      ],
+      "hitch_blank_x": 210,
+      "hitch_blank_y": 12,
+      "motor_tie_y": [
+        39,
+        52
+      ],
+      "motor_tie_x": [
+        156,
+        159
+      ],
+      "motor_tie_z": [
+        16.25,
+        26.5
+      ],
+      "front_pocket_x": [
+        9,
+        18.8
+      ],
+      "front_pocket_ranges": [
+        [
+          6,
+          24
+        ],
+        [
+          26,
+          45
+        ]
+      ],
+      "front_lower": 23.5,
+      "front_min_roof": 2.4,
+      "front_gradient": 0.2,
+      "front_slope_intercept": 31.45,
+      "hood_cut": [
+        [
+          66,
+          30
+        ],
+        [
+          87,
+          30
+        ],
+        [
+          87,
+          45.7
+        ],
+        [
+          75,
+          43.3
+        ]
+      ],
+      "side_lighten": 0.35,
+      "pin_hole_plug": [
+        [
+          109.9,
+          130.1
+        ],
+        [
+          -55.3,
+          -53.7
+        ],
+        [
+          30.9,
+          37.8
+        ]
+      ],
+      "rail_half": 53.5,
+      "hinge_base_radius": 3.2,
+      "hinge_web": 4.0
+    },
+    "hitch": {
+      "offset": 36,
+      "root_x": 208,
+      "tip_x": 225,
+      "z": [
+        24,
+        28.5
+      ]
+    },
+    "review": {
+      "cell_lift": 20.75,
+      "cell_shift": 85,
+      "approach": [
+        216,
+        -36,
+        33.55,
+        6,
+        44
+      ],
+      "lever": [
+        139,
+        153,
+        -76,
+        -56,
+        31,
+        37
+      ],
+      "tow_start_x": 226,
+      "tow_start_z": 26.25,
+      "tow_r": 0.65,
+      "views_center": [
+        119,
+        34,
+        0
+      ],
+      "views_frame": 185,
+      "open_center": [
+        119,
+        60,
+        0
+      ],
+      "open_frame": 199,
+      "tolerance": 0.002,
+      "gear_envelopes": [
+        [
+          169.120314,
+          32,
+          4.7625
+        ],
+        [
+          185,
+          20.1,
+          16.66875
+        ]
+      ],
+      "gear_y": 20.5,
+      "axle_z": [
+        17.625,
+        20.1
+      ],
+      "wire_x": [
+        -35,
+        320
+      ],
+      "print_tolerance": 0.005
+    },
+    "source": "Wedge v11 checkpoint, v9 printed solids in the verified archive, V2 motor slide, hook and three-knuckle hinge with two open crossbars. Dimensions in mm and degrees."
   }
 }
