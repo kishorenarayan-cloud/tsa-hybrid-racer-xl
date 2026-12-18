@@ -240,7 +240,46 @@
         0
       ],
       "frame_mm": 229,
-      "fixed_gap": 0.2
+      "fixed_gap": 0.2,
+      "test": {
+        "cable_probe_length": 48,
+        "selector_probe_yz": [
+          -9,
+          35
+        ],
+        "cell_lift": 55,
+        "cell_shift": 82,
+        "button_yz": [
+          -33,
+          35
+        ],
+        "tow_r": 0.65,
+        "tow_origin": [
+          264,
+          36,
+          19.5
+        ],
+        "tow_target_height": 1.0,
+        "weight_assumed_radius": 13,
+        "printer_bed": [
+          220,
+          220,
+          250
+        ],
+        "overlap_mm3": 0.0001,
+        "opening_step_deg": 2.5,
+        "physical_panel_grams_range": [
+          65,
+          120
+        ]
+      },
+      "source": "V2 provisional masses in grams per occurrence. Approximate axle mass from solid steel round stock. Replace remaining estimates with scale data. Probe, wire, pellet radius, hardware costs and printer settings need physical verification.",
+      "open_center": [
+        124,
+        96,
+        0
+      ],
+      "open_frame_mm": 255
     },
     "hinge": {
       "pivot_x": 242.0,
@@ -292,7 +331,10 @@
       "tab_projection": 2.5,
       "coupon_length": 18,
       "coupon_pad_t": 2,
-      "source": "V2 design targets in mm. Panel thickness includes the v9 STEP edge envelope. 0.35 mm running gaps require a physical coupon."
+      "source": "V2 design targets in mm. Panel thickness includes the v9 STEP edge envelope. 0.35 mm running gaps require a physical coupon.",
+      "release_travel": 1.5,
+      "stop_overrun_deg": 1,
+      "seat_underside": 54.8
     },
     "chassis": {
       "rail_x": [
@@ -362,7 +404,9 @@
         16.3
       ],
       "boolean_mm": 0.2,
-      "source": "v9 installed axle, sleeve and BH321 envelopes. V2 rectangular rail webs and two narrow adhesive seats."
+      "source": "v9 installed axle, sleeve and BH321 envelopes. V2 rectangular rail webs and two narrow adhesive seats.",
+      "drain_d": 2.8,
+      "vent_from_left": 14
     },
     "motor-mount": {
       "axis": [
@@ -376,10 +420,10 @@
       "cradle_top": 33.7,
       "base_x": [
         154.3,
-        182.2
+        182.4
       ],
       "base_z": [
-        18.2,
+        18.0,
         19.55
       ],
       "base_y": [
@@ -400,7 +444,7 @@
       ],
       "slot_x": [
         157.5,
-        179.2
+        179.1
       ],
       "slot_y": [
         -8,
@@ -420,7 +464,7 @@
       "tie_z": 23,
       "source": "32 DP and provisional 10/40 only. Open motor saddle with two pairs of short slots for M2 clamping screws. Verify actual backlash before selecting offset. Screw hardware and straps are not kit inputs.",
       "runner_x": [
-        156,
+        155.5,
         182.2
       ],
       "runner_z": [
@@ -428,7 +472,9 @@
         18
       ],
       "brace_x": 155.5,
-      "ear": 1.8
+      "ear": 1.8,
+      "tie_offset": 11.15,
+      "tie_depth": 1.3
     },
     "hitch": {
       "offset": 36,
@@ -465,7 +511,8 @@
         ]
       ],
       "probe_min": 3,
-      "source": "Centerline slots with stagger-free mirrored tapers and open bottom for the fixed wire. No national minimum wire height given. Test actual line and carpet sag."
+      "source": "Centerline slots with stagger-free mirrored tapers and open bottom for the fixed wire. No national minimum wire height given. Test actual line and carpet sag.",
+      "entry_offset": 1.6
     },
     "shell": {
       "wall": 1.0,

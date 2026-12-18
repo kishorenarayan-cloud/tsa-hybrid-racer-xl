@@ -18,12 +18,14 @@ def chassis(s):
             r=c['boss_r']
             span=c['web_half_length']
             cut(rail,box(left,x-r,a+t,b-t,z0+t,z1-t))
+            cut(rail,cyl(left+c['vent_from_left'],side*y,z0-e,c['drain_d']/2,t+2*e,'z'))
             left=x+r
             join(rail,cyl(x,a,z,r,b-a),
                  poly([(x-span,z0),(x+span,z0),(x+span,z1),
                        (x+r/2,z+r-t),(x-r/2,z+r-t),(x-span,z1)],a,b))
             cut(rail,cyl(x,a-e,z,bore,b-a+2*e))
         cut(rail,box(left,x1-t,a+t,b-t,z0+t,z1-t))
+        cut(rail,cyl(left+c['vent_from_left'],side*y,z0-e,c['drain_d']/2,t+2*e,'z'))
         rails.append(rail)
     cx,cy,cz=c['battery_center']
     width=c['shelf_width']/2

@@ -11,9 +11,10 @@ def guides(s,frame):
         # Cut the entry in the feet only. A full-width bridge ties the two rail halves.
         body=box(a,b,-edge,edge,roof,roof+c['crown'])
         for sign in (-1,1):
+            tip=throat+sign*c['entry_offset']
             outline=[(edge,low),(edge,roof+c['crown']),(w,roof+c['crown']),
-                     (w,low+c['funnel']+c['lip_height']),(throat,low+c['funnel']),
-                     (throat+c['funnel'],low)]
+                     (w,low+c['funnel']+c['lip_height']),(tip,low+c['funnel']),
+                     (tip+c['funnel'],low)]
             join(body,endpoly([(sign*y,z) for y,z in outline],a,b))
         join(frame,solid(body,'open guide'))
     return frame

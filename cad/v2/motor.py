@@ -28,6 +28,7 @@ def motor_mount(s,frame):
                          center-half,center+half,low-e,high+e))
     # Two vertical slots beside the can retain a replaceable tie around its waist.
     for sign in [-1,1]:
-        center=x+sign*(radius+c['ear'])
-        cut(base,box(center-c['ear']/2,center+c['ear']/2,-c['tie_width']/2,c['tie_width']/2,low-e,high+e))
+        center=x+sign*c['tie_offset']
+        cut(base,box(center-c['tie_depth']/2,center+c['tie_depth']/2,-c['tie_width']/2,c['tie_width']/2,low-e,high+e))
+    cut(base,box(x-outer-e,x+outer+e,ymin-e,ymax+e,z-outer-e,low))
     return solid(base,'motor slide')
