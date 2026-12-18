@@ -16,8 +16,9 @@ c20d01a shell
 092e495 Flat motor feet, internal rail vents and retaining lips
 6fa3eca Installed centers, persistent colors and service probes
 c0719b8 Cross-check STL topology and axle moments
+6fa0d44 Correct Fusion opening direction and verify saved motion
 ## IN PROGRESS
-V2 dedc5d six meshes passed. Native revolute joint test failed, investigate direction on scratch import. Preserve static passes.
+Finish and publish from renders/20261218T041514Z-v2-dedc5d/Wedge_XL_V2.f3d via --reopen and --publish. Check new joint and saved colors. No solid changes.
 ## NEXT STEPS
 1. Run python3 scripts/build_v2.py. Compare installed print centers to STL signed centroids.
 2. Review 4 views, hinge motion, service probes, guides, gears, printing, then archive and publish.
@@ -28,7 +29,7 @@ Rejected reusing the old friction pins or assuming 30° downward travel through 
 ## Open risks
 First draft passed static and size. Supersede its incorrect mass split (temporary bodies gave zero centers).
 INCOMPLETE full service, second print audit, loaded towing, gear mesh and physical tests.
-UNPUSHED: main, c0719b8 (plus this handoff)
+UNPUSHED: main, 6fa0d44 (plus this handoff)
 Checks: python3 scripts/run_fusion_build.py wedge for old release only. Revert with git revert <hash>.
 Prior agent limits interrupted V2. Draft files recovered, user requested continuation. No Fusion changes.
 Pinned source output/wedge_v9/Wedge_XL_v9.f3d. Never save/close user's modified live Wedge document.
