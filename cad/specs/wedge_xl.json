@@ -721,6 +721,24 @@
       },
       "boolean_overlap": 0.35,
       "source": "Assembly shifts use Fusion XYZ (Y up). Deck geometry is local X rear, Y across, Z up, mm. V9 PBS110 saddle and lip from cad/hardware_mounts_2026_11_15.py push_mount, and v9 SS12F15 bond shelf. Confirm B and S polarity when wiring, lever throw and button retention before competition."
+    },
+    "fixtures": {
+      "drag_link": {
+        "eye_spacing": 26,
+        "outer_d": 16,
+        "scale_hole_d": 8,
+        "line_hole_d": 5,
+        "thickness": 3.2
+      },
+      "weigh_stand": {
+        "wheel_margin": 2.5,
+        "beam_t": 4.4,
+        "pad_rise": 1.6,
+        "chock_x": 10,
+        "chock_depth": 3,
+        "chock_height": 1.8
+      },
+      "source": "Optional V2 bench fixtures in mm. Tire seats span both nominal tracks. Check the spring-scale hook against the larger hole before printing."
     }
   }
 }
