@@ -624,6 +624,103 @@
         "bead_radius": 1.05,
         "web_height": 1.8
       }
+    },
+    "controls": {
+      "button_shift_xyz_mm": [
+        59,
+        1.45,
+        -3
+      ],
+      "selector_from_xyz_mm": [
+        145.833554,
+        33.95,
+        53.902038
+      ],
+      "selector_to_xyz_mm": [
+        272,
+        35,
+        9
+      ],
+      "selector_y_deg": 90,
+      "button_axis_yz_before_shift": [
+        -36,
+        33.55
+      ],
+      "saddle_start_x_before_shift": 203.6,
+      "saddle": [
+        5.1,
+        3.7,
+        3.45,
+        1.15
+      ],
+      "lip": [
+        5.3,
+        3.6,
+        1,
+        -2.3
+      ],
+      "lip_offset": 4.95,
+      "root_half_width": 2.7,
+      "root_height": 0.85,
+      "deck_x": [
+        265.5,
+        269.6
+      ],
+      "deck_y": [
+        -39,
+        -6.5
+      ],
+      "deck_z": [
+        23.2,
+        29.4
+      ],
+      "strut_xz": [
+        [
+          248,
+          18.8
+        ],
+        [
+          253,
+          18.8
+        ],
+        [
+          267,
+          23.2
+        ],
+        [
+          267,
+          28.6
+        ],
+        [
+          262,
+          28.6
+        ],
+        [
+          252,
+          22.5
+        ],
+        [
+          248,
+          22.5
+        ]
+      ],
+      "strut_width": 2.6,
+      "selector_shelf_x": [
+        -4.3,
+        0.4
+      ],
+      "selector_shelf_half_width": 5,
+      "selector_bond_gap": 0.2,
+      "legend_unit": 0.8,
+      "legend_depth": 0.55,
+      "legend_y": {
+        "G": -37,
+        "O": -32.5,
+        "B": -17,
+        "S": -11
+      },
+      "boolean_overlap": 0.35,
+      "source": "Assembly shifts use Fusion XYZ (Y up). Deck geometry is local X rear, Y across, Z up, mm. V9 PBS110 saddle and lip from cad/hardware_mounts_2026_11_15.py push_mount, and v9 SS12F15 bond shelf. Confirm B and S polarity when wiring, lever throw and button retention before competition."
     }
   }
 }
