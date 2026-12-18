@@ -96,14 +96,6 @@ def add_part(design,name,bodies,original=None):
             if base_color:
                 ap=design.appearances.itemByName(base_color.name)
                 body.appearance=ap or design.appearances.addByCopy(base_color,base_color.name)
-        else:
-            rgb={'Shell':(184,190,197),'Backbone':(41,50,58),'Motor slide':(34,100,163),
-                 'Solar tray':(151,162,172)}[name]
-            ap=design.appearances.addByCopy(design.appearances.itemByName('V2 Backbone') or body.appearance,'V2 '+name)
-            for prop in ap.appearanceProperties:
-                if prop.objectType==ac.ColorProperty.classType() and 'color' in prop.id.lower():
-                    prop.value=ac.Color.create(*rgb,255)
-            body.appearance=ap
     return occ
 
 
@@ -128,8 +120,8 @@ def assemble(design,parts,groups,refs,s):
     hinge_joint=root.asBuiltJoints.add(ji)
     hinge_joint.name='Rear lift, release side tab before opening'
     lim=af.RevoluteJointMotion.cast(hinge_joint.jointMotion).rotationLimits
-    lim.minimumValue=-math.radians(h['hinge_limit_deg'])
-    lim.maximumValue=0
+    lim.maximumValue=math.radians(h['hinge_limit_deg'])
+    lim.minimumValue=0
     lim.isMinimumValueEnabled=True
     lim.isMaximumValueEnabled=True
     root.asBuiltJoints.add(root.asBuiltJoints.createInput(tray,panel,None)).name='Releasable panel edge clips'
@@ -143,3 +135,85 @@ def assemble(design,parts,groups,refs,s):
     assert design.computeAll()
     adsk.doEvents()
     return occ,hinge_joint
+
+
+def appearance_v2(d,source,s):
+    palette={}
+    for item in ['Silver body','Light bar','Reference Chassis','Reference Hinge Blue','Wheel arch graphite']:
+        ap=source.appearances.itemByName(item)
+        if ap:
+            palette[item]=d.appearances.itemByName(item) or d.appearances.addByCopy(ap,item)
+    colors={'Shell':'Silver body','Solar tray':'Silver body','Backbone':'Reference Chassis',
+            'Motor slide':'Reference Hinge Blue'}
+    for o in d.rootComponent.allOccurrences:
+        name=o.component.name
+        if name not in colors:continue
+        b=o.component.bRepBodies.item(0)
+        if colors[name] in palette:b.appearance=palette[colors[name]]
+        if name not in ('Shell','Backbone'):continue
+        for face in b.faces:
+            loc=face.pointOnFace
+            x,z,y=loc.x*10,loc.y*10,-loc.z*10
+            key=None
+            if name=='Shell':
+                if x<s['v2']['shell']['tip'][0]-0.01:key='Light bar'
+                if z<s['v2']['shell']['fascia_bottom'] and x<0:key='Wheel arch graphite'
+            if name=='Backbone':
+                if x>s['v2']['hitch']['root_x'] and y>0 and z<=s['v2']['hitch']['z'][1]:
+                    key='Reference Hinge Blue'
+                if x<0 and y<-s['v2']['shell']['half_width'] and z>s['v2']['hinge']['panel_bottom']:
+                    key='Reference Hinge Blue'
+            if key in palette:face.appearance=palette[key]
+
+
+def finish_v2(d,source,s,r,job,app,doc,out):
+    cfg=s['v2']['core']
+    h=s['v2']['hinge']
+    root=d.rootComponent
+    parts={o.component.name:o for o in root.allOccurrences}
+    assert len(parts)==26 and root.asBuiltJoints.count==2
+    for name,volume in job['expected'].items():
+        assert abs(parts[name].bRepBodies.item(0).volume-volume)*1000<s['tolerances']['volume_mm3']
+    appearance_v2(d,source,s)
+    r['appearances']={n:parts[n].component.bRepBodies.item(0).appearance.name for n in job['expected']}
+    joint=root.asBuiltJoints.item(0)
+    motion=af.RevoluteJointMotion.cast(joint.jointMotion)
+    lim=motion.rotationLimits
+    lim.maximumValue=math.radians(h['hinge_limit_deg'])
+    lim.minimumValue=0
+    lim.isMinimumValueEnabled=True
+    lim.isMaximumValueEnabled=True
+    panel=parts['Ray Catcher solar panel']
+    tray=parts['Solar tray']
+    leaf=orient(tm.copy(tray.bRepBodies.item(0)),False)
+    saved=mm_box(panel.preciseBoundingBox)
+    axis=(h['pivot_x'],0,h['pivot_z'])
+    errors={}
+    for angle in (h['hinge_limit_deg']/2,h['hinge_limit_deg'],0):
+        motion.rotationValue=math.radians(angle)
+        adsk.doEvents()
+        app.activeViewport.refresh()
+        measured=mm_box(tray.preciseBoundingBox)
+        expected=mm_box(orient(turn(leaf,angle,axis)).preciseBoundingBox)
+        errors[angle]=max(abs(a-b) for p,q in zip(measured,expected) for a,b in zip(p,q))
+        assert errors[angle]<s['tolerances']['bounds_mm'],(angle,measured,expected)
+        if angle==h['hinge_limit_deg']:
+            assert mm_box(panel.preciseBoundingBox)[1][1]>saved[1][1]
+            folder=out/'open'
+            folder.mkdir()
+            info={'source':r['source']}
+            capture(app,doc,folder,info,cfg['open_center'],cfg['open_frame_mm'])
+            r['open_views']=info['views']
+            r['checks']['open_interference']=static_check(d,[b for o in root.allOccurrences for b in o.bRepBodies])
+    assert mm_box(panel.preciseBoundingBox)==saved
+    r['checks']['joint']=dict(status='passed',bounds_error_mm=errors,range_deg=[0,h['hinge_limit_deg']])
+    vp=app.activeViewport
+    cam=vp.camera
+    cam.cameraType=ac.CameraTypes.OrthographicCameraType
+    cam.target=point(*cfg['assembly_center'])
+    cam.eye=point(-276,288,500)
+    cam.upVector=vector(0,1,0)
+    cam.isSmoothTransition=False
+    cam.viewExtents=cfg['frame_mm']/10
+    vp.camera=cam
+    vp.refresh()

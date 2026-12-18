@@ -64,6 +64,11 @@ def build_v2(job):
             checkpoint('reopen')
             doc,d=import_copy(app,job['reopen'],owned)
             assert not doc.documentReferences.count
+            assert digest(Path(job['reopen']).read_bytes())==job['origin_sha256']
+            r['previous_geometry_git']=job['prior']
+            palette_doc,source=import_copy(app,job['archive'],owned)
+            doc.activate()
+            finish_v2(d,source,s,r,job,app,doc,out)
         else:
             checkpoint('source')
             src,source=import_copy(app,job['archive'],owned)
@@ -76,12 +81,17 @@ def build_v2(job):
             doc,d=new_design(app,owned)
             occ,joint=assemble(d,parts,groups,refs,s)
             r['print_centers_x']={n:occ[n].bRepBodies.item(0).physicalProperties.centerOfMass.x*10 for n in parts}
+            appearance_v2(d,source,s)
             checkpoint('assembled')
         assert doc==app.activeDocument and not doc.dataFile
         bodies=measure(d,r)
         r['checks']['static_interference']=static_check(d,bodies)
         checkpoint('static')
         capture(app,doc,out,r,cfg['assembly_center'],cfg['frame_mm'])
+        if job['reopen']:
+            assert not r['checks']['static_interference']['pairs']
+            target=out/'Wedge_XL_V2.f3d'
+            assert d.exportManager.execute(d.exportManager.createFusionArchiveExportOptions(str(target)))
         if not job['reopen']:
             checkpoint('motion')
             review_v2(s,r,parts,groups,h,original,moved,hardware)

@@ -154,7 +154,7 @@ def service_v2(s,r,parts,groups,out,app,doc,joint):
     design=af.Design.cast(doc.products.itemByProductType('DesignProductType'))
     roof=next(o for o in design.rootComponent.allOccurrences if o.component.name=='Solar tray')
     try:
-        motion.rotationValue=-math.radians(h['hinge_limit_deg'])
+        motion.rotationValue=math.radians(h['hinge_limit_deg'])
         adsk.doEvents()
         measured=mm_box(roof.preciseBoundingBox)
         expected=mm_box(orient(open_tray[0]).preciseBoundingBox)
