@@ -466,6 +466,164 @@
       ],
       "probe_min": 3,
       "source": "Centerline slots with stagger-free mirrored tapers and open bottom for the fixed wire. No national minimum wire height given. Test actual line and carpet sag."
+    },
+    "shell": {
+      "wall": 1.0,
+      "half_width": 51.5,
+      "tip": [
+        -13,
+        35.8
+      ],
+      "peak": [
+        80,
+        50
+      ],
+      "fascia_bottom": 22.8,
+      "lamp": [
+        33.1,
+        34.8,
+        0.45
+      ],
+      "windshield": [
+        17,
+        78,
+        48,
+        3
+      ],
+      "side_profile_tail": [
+        [
+          212,
+          45
+        ],
+        [
+          212,
+          11.5
+        ],
+        [
+          209,
+          10.5
+        ],
+        [
+          208,
+          10.5
+        ],
+        [
+          208,
+          30
+        ],
+        [
+          196,
+          42.5
+        ],
+        [
+          174,
+          42.5
+        ],
+        [
+          162,
+          30
+        ],
+        [
+          162,
+          11.5
+        ],
+        [
+          159,
+          9
+        ],
+        [
+          49,
+          9
+        ],
+        [
+          45,
+          11.5
+        ],
+        [
+          45,
+          28
+        ],
+        [
+          34,
+          37.3
+        ],
+        [
+          16,
+          37.3
+        ],
+        [
+          5,
+          28
+        ],
+        [
+          5,
+          11.5
+        ],
+        [
+          -6,
+          11.5
+        ]
+      ],
+      "windows": [
+        [
+          [
+            36,
+            40.3
+          ],
+          [
+            80,
+            48
+          ],
+          [
+            92,
+            47.6
+          ],
+          [
+            89,
+            40.3
+          ]
+        ],
+        [
+          [
+            95,
+            47.5
+          ],
+          [
+            153,
+            45
+          ],
+          [
+            159,
+            40.3
+          ],
+          [
+            92,
+            40.3
+          ]
+        ]
+      ],
+      "id_lower_left_xz": [
+        100,
+        9.5
+      ],
+      "clips": {
+        "centers": [
+          58,
+          143
+        ],
+        "width": 7,
+        "rest_inner_y": 46.8,
+        "rest_z": 21.2,
+        "rest_thickness": 1.2,
+        "shoulder_y": 48.3,
+        "shoulder_height": 1.5,
+        "bead_center_yz": [
+          48.4,
+          10.55
+        ],
+        "bead_radius": 1.05,
+        "web_height": 1.8
+      }
     }
   }
 }
