@@ -444,6 +444,28 @@
       "bevel": 1.8,
       "mouth": 3.0,
       "source": "V2 right recovery hook. Line enters laterally and seats against the back of the J. Verify loop/knot diameter."
+    },
+    "guides": {
+      "width": 7,
+      "height": 25,
+      "bottom": 0.95,
+      "lip_height": 0.85,
+      "wall": 1.45,
+      "entry": 1.15,
+      "funnel": 0.75,
+      "crown": 1.6,
+      "depth": [
+        [
+          -7.7,
+          -1.3
+        ],
+        [
+          245.15,
+          249.85
+        ]
+      ],
+      "probe_min": 3,
+      "source": "Centerline slots with stagger-free mirrored tapers and open bottom for the fixed wire. No national minimum wire height given. Test actual line and carpet sag."
     }
   }
 }
