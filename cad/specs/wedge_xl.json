@@ -363,6 +363,72 @@
       ],
       "boolean_mm": 0.2,
       "source": "v9 installed axle, sleeve and BH321 envelopes. V2 rectangular rail webs and two narrow adhesive seats."
+    },
+    "motor-mount": {
+      "axis": [
+        169.120314,
+        32
+      ],
+      "gear_side": 15.2,
+      "end_side": -13.6,
+      "outer_r": 14.5,
+      "ring_width": 4,
+      "cradle_top": 33.7,
+      "base_x": [
+        154.3,
+        182.2
+      ],
+      "base_z": [
+        18.2,
+        19.55
+      ],
+      "base_y": [
+        -19.5,
+        19.5
+      ],
+      "mount_beam_x": [
+        156,
+        160
+      ],
+      "mount_beam_y": [
+        -43,
+        43
+      ],
+      "mount_beam_z": [
+        16.25,
+        18
+      ],
+      "slot_x": [
+        157.5,
+        179.2
+      ],
+      "slot_y": [
+        -8,
+        8
+      ],
+      "slot_width": 2.5,
+      "bolt_d": 2.2,
+      "bolt_top": 20.5,
+      "block_size": 5,
+      "slide_x": [
+        -0.5,
+        0,
+        0.5
+      ],
+      "side_gap": 0.25,
+      "tie_width": 3,
+      "tie_z": 23,
+      "source": "32 DP and provisional 10/40 only. Open motor saddle with two pairs of short slots for M2 clamping screws. Verify actual backlash before selecting offset. Screw hardware and straps are not kit inputs.",
+      "runner_x": [
+        156,
+        182.2
+      ],
+      "runner_z": [
+        14.5,
+        18
+      ],
+      "brace_x": 155.5,
+      "ear": 1.8
     }
   }
 }
