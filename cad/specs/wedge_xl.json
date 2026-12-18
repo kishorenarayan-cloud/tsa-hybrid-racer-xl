@@ -293,6 +293,76 @@
       "coupon_length": 18,
       "coupon_pad_t": 2,
       "source": "V2 design targets in mm. Panel thickness includes the v9 STEP edge envelope. 0.35 mm running gaps require a physical coupon."
+    },
+    "chassis": {
+      "rail_x": [
+        -8,
+        250
+      ],
+      "rail_y": 44,
+      "rail_width": 8,
+      "rail_z": [
+        11.8,
+        21
+      ],
+      "wall": 1.2,
+      "sleeve_stations": [
+        [
+          25,
+          17.625
+        ],
+        [
+          185,
+          20.1
+        ]
+      ],
+      "boss_r": 5.8,
+      "web_half_length": 8,
+      "front_cross": [
+        -8,
+        -1,
+        13,
+        22
+      ],
+      "rear_cross": [
+        245,
+        250,
+        18,
+        23
+      ],
+      "cross_half": 43,
+      "guide_notch_half": 4,
+      "battery_old_center": [
+        120.5,
+        0,
+        29
+      ],
+      "battery_center": [
+        136,
+        0,
+        20
+      ],
+      "battery_turn_deg": 90,
+      "tray_rail_x": [
+        121,
+        151
+      ],
+      "shelf_width": 4,
+      "shelf_thickness": 2.4,
+      "bond_gap": 0.2,
+      "endi_gap": 0.4,
+      "keeper_w": 1.5,
+      "keeper_h": 2.6,
+      "keeper_len": 9,
+      "brace": [
+        42,
+        118,
+        3,
+        2.2,
+        16.3
+      ],
+      "boolean_mm": 0.2,
+      "source": "v9 installed axle, sleeve and BH321 envelopes. V2 rectangular rail webs and two narrow adhesive seats."
     }
   }
 }
