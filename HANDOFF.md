@@ -4,8 +4,9 @@ Goal: build and validate the V2 chassis, captive rear hinge and removable shell 
 2578f6e tagged pre-v2 on main, pushed. Existing legacy files were already untracked and remain local.
 d3f3a00 agents-md
 3cd2235 core
+07cebb3 hinge
 ## IN PROGRESS
-cad/v2/hinge.py missing, controls and shell drafts recovered. Check any open Fusion changes before building.
+Hinge coupon 0.35 mm, contact ±30, interference ±31 verified in Fusion. Implement chassis next. Shell, controls and fixture draft solids generated successfully.
 ## NEXT STEPS
 1. Finish shared BRep helpers, hinge and chassis. Keep kit copies unchanged except for placement.
 2. Add motor saddle, hook, guides, shell and controls. Run checks and save local archive and prints.
@@ -15,7 +16,7 @@ Separate isolated hardware copies. Panel bottom 56 mm, front rises, hinge at rea
 Rejected reusing the old friction pins or assuming 30° downward travel through a seated tray.
 ## Open risks
 INCOMPLETE V2 build, coupon, loaded tow, gear mesh, wire, mass assumptions and access.
-UNPUSHED: main, 3cd2235 (plus this handoff)
+UNPUSHED: main, 07cebb3 (plus this handoff)
 Checks: python3 scripts/run_fusion_build.py wedge for old release only. Revert with git revert <hash>.
 Prior agent limits interrupted V2. Draft files recovered, user requested continuation. No Fusion changes.
 Pinned source output/wedge_v9/Wedge_XL_v9.f3d. Never save/close user's modified live Wedge document.
