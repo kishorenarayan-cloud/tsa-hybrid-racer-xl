@@ -12,17 +12,16 @@ Student guides fit fixed wire up to 15 mm high. Keep the 5 oz load on track on t
 Check full material cost below $50 excluding panel and recycled parts. Record receipts and AI use.
 Use a neutral car name. See output/wedge_v9/NATIONAL.md and the local rulebook for documentation.
 Legacy runner: python3 scripts/run_fusion_build.py wedge (read-only v9). See .github/README.md.
-New build: cad/v2/ holds geometry modules. Use the run command in HANDOFF.md.
+Main workflow is in cad/compact/ with shared helpers in cad/v2/. Use the commands in HANDOFF.md.
 Review iso, top, front, side and solid checks from the same run. Never count skipped checks as passes.
 Run changed checks once. Avoid repeat scans. Commit each part and update HANDOFF.md after milestones.
 Keep local CAD, renders, archives, and legacy untracked files private. Stage named workflow files only.
-Current decisions: independent V2 with a rear captive hinge, edge tray, box rails and offset hook.
-Use pre-v2 for rollback. A branch does not isolate Fusion cloud designs.
-V2 cloud Wedge XL V2 - bfdcad v1 is standalone with zero external references.
-V2 geometry is independent of the older inspection workflow. Specs live under the v2 key.
-Use python3 scripts/build_v2.py, then python3 scripts/check_v2_mesh.py renders/<run>.
-Check the generated archive with python3 scripts/build_v2.py --reopen renders/<run>/Wedge_XL_V2.f3d.
-Read cad/v2/PRINT.md for the coupon, motion limits, hand checks and fixture instructions.
-The installed hinge opens 0 to +30 degrees. The coupon alone allows ±30. No negative race travel.
-Use the installed centers for load estimates and confirm against the mesh moments and real scales.
-No cloud publication for a routine check. Add --publish only for an intended independent release.
+Current decisions follow the main Wedge XL - Assembly v12. v11 is the recoverable checkpoint.
+Keep the linked nose, filled skins, squiggle followers and original 160 mm wheelbase.
+Open cradle pivots 75% back along the panel. Race flat and lift to +15° by hand for service.
+The 36 mm lateral recovery hook and slotted motor slide are carried over from V2.
+Read cad/compact/PRINT.md and cad/baselines/wedge_compact.json for prototype limits and assumptions.
+Trial with python3 scripts/build_compact.py. --apply is a one-time guarded v11 migration, already done.
+For later changes use the saved v12 as baseline. Never alter linked designs implicitly.
+The independent Wedge XL V2 - bfdcad v1 remains an experiment with separate geometry and parts.
+Use python3 scripts/build_v2.py only for that separate design. Do not publish a duplicate.

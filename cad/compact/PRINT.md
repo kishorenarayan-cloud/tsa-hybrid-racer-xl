@@ -1,0 +1,26 @@
+# Wedge XL • compact prototype
+
+Use the print files from this revision together. The assembly uses the Wedge nose, matching filled windows and both original squiggle guides. The rear recovery hook, motor slide and captive pivot replace the old centered tongue, fixed saddle, carrier and pins. The roof opens for service and rides flat for racing. It has no intermediate lock.
+
+The saved main Wedge XL assembly v12 is the master. The included F3D is the matching standalone trial with internal parts. Its nose shading can differ from the linked Fusion nose. The panel-hidden images show that trial. Closed and raised images show the main assembly.
+
+The solid PLA estimate is 122.34 g of printed parts, down from 148.58 g. With assumed kit weights the estimate is 346.84 g at 41.65% front and 58.35% rear. The older long-body target was 60–65% rear. Check real loading on two level scales with the car assembled. Supports, infill, wire, adhesive and fasteners change the estimate.
+
+## Print order
+
+1. Start with **Test_hinge.stl**. Preserve both shells as one aligned object. Test the same material, orientation and settings as the frame. The nominal hinge clearance is 0.35 mm. Start with 0.16 mm layers and a 0.4 mm nozzle. Block supports inside the hinge and under the stop faces. Support the underside of the lever where it is accessible. After cooling, verify free movement through 15° and a firm stop. If it sticks, tune extrusion and cooling on the coupon. Never pry on the chassis.
+2. Print **Chassis_with_captive_carrier.stl** once, preserving the two shells and their relative heights. Do not drop individual shells to the bed, union, scale or auto-repair them. The footprint is 218 × 132.17 mm before supports. A 220 mm bed has only 1 mm at either end when centered. Check the actual printable area and purge line. Use a larger bed if needed. The first layer has only 50 mm² of direct contact. In the slicer, check adhesion and plan removable supports under the rails, elevated bars, shelf and transverse hinge bridge. Keep support out of the small moving gaps, axle seats and guide sockets. Inspect every layer near the clips and latch before committing a long print.
+3. Print **Side_Left.stl**, **Side_Right.stl**, **Nose.stl** and **Motor_slide.stl** once each. Print **Guide_Follower.stl** twice. The skins lie flat on their inner faces. Keep paint off the mounting lands. Use graphite on the raised flares, dark glass on the window recesses, silver on the panels and white on the headlight strip. Keep the 30 × 30 mm ID square clear on the right door at X = 61–91 mm and Z = 7–37 mm in chassis coordinates.
+
+## Assembly and access
+
+- Dry-fit and flex the frame before adding skins. Check the rear uprights and the front latch roots for whitening or cracks. Align the four sleeve seats with temporary axles. Keep adhesive out of both bores and the rotating parts. Retain the Wedge locating pads and thin removable attachment at the sides. Fit wheels last.
+- Thread a thin, approximately 2.5 × 1 mm tie through the motor slide slots before installation. The front tie channel faces the crossbeam relief. Test four low-profile M2 screws and nut clearance under the can. Start with the slide centered. Its ±0.5 mm travel sets gear engagement. Check actual backlash and shaft parallelism before tightening. The nominal pair is 10T / 40T at 32 DP and 19.84 mm centers. The saddle ID is 24.6 mm for the 24 mm CAD can. Measure the real motor, wheels, 3.175 mm axles and gear faces. No independent caliper record was available.
+- Check the 3.05 mm panel edge and 126.21 mm width. Slide the panel into the four short guides from the rear before wiring. Avoid forcing the small lips out over the panel. Center it with 66.46 mm behind the pivot. Check that the guides clear the active cells. Use removable tape at the inactive edge pads for fore–aft retention. Check under braking. Leave slack at the pivot and secure the leads clear of the gears, latch and guide line.
+- Hold the panel, unload the catch and ease the blue tab outward about 1 mm. Raise the front to the 15° stop and hold it. Remove the right cell first. Release its spring contact, lift it about 21 mm, move it slightly rearward and slide out over the right side, opposite the selector. Repeat for the left cell. Reverse to install. Check real finger space, leads and spring travel. Close with the tab held out, seat both rails and release. Test repeatedly without twisting the frame.
+
+## Track checks
+
+Use only the guide wire to steer. Fit and remove the squiggles with both ends of the wire fixed. Test sag, bumps and guide height on the actual track. Confirm the 36 mm offset hook retains the actual loop behind the return. Tow the supplied 5 oz weight with the 36-inch line. Watch from the side for uninterrupted track contact. Check for yaw, guide rub, crossed lines or wheel slip before timing.
+
+Check both power branches, the unmodified panel and motor ratings, selector orientation and normally closed start button. Hold the button open at READY, select the supplied AAs at SET, then release at GO. Confirm team ID visibility, actual mass, materials receipts, student documentation and AI disclosure. CAD checks alone cannot establish competition compliance.

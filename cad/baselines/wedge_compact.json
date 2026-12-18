@@ -1,0 +1,590 @@
+{
+  "git": {
+    "revision": "091ce1b0fec01d0986c43cbe72e537b81476ce39",
+    "state": "clean"
+  },
+  "occurrence_count": 30,
+  "solid_count": 41,
+  "workflow": "015e11d1e18113643420e0025a193c50e59e20500812f409c270b2853c612d98",
+  "bounds_mm": [
+    [
+      -14.955,
+      -0.0,
+      -69.85
+    ],
+    [
+      250.955,
+      67.75,
+      69.85
+    ]
+  ],
+  "checks": {
+    "static": {
+      "status": "passed",
+      "scope": "all installed solid bodies, including hidden hardware",
+      "bodies": 41,
+      "coincident_faces": false,
+      "pairs": []
+    },
+    "panel": {
+      "status": "passed",
+      "installed": [
+        [
+          -14.955,
+          -63.105,
+          61.5
+        ],
+        [
+          250.955,
+          63.105,
+          64.55
+        ]
+      ],
+      "pivot_fraction": 0.750084615095333
+    },
+    "motion": {
+      "status": "passed",
+      "poses": {
+        "0": {
+          "overlap_mm3": 0.0,
+          "button_gap": 6.0,
+          "size_mm": [
+            265.91,
+            139.7,
+            67.75
+          ]
+        },
+        "1": {
+          "overlap_mm3": 0.0,
+          "button_gap": 6.0,
+          "size_mm": [
+            265.9219,
+            139.7,
+            68.1772
+          ]
+        },
+        "2": {
+          "overlap_mm3": 0.0,
+          "button_gap": 6.0,
+          "size_mm": [
+            265.8527,
+            139.7,
+            71.4545
+          ]
+        },
+        "3": {
+          "overlap_mm3": 0.0,
+          "button_gap": 6.0,
+          "size_mm": [
+            265.7026,
+            139.7,
+            74.9243
+          ]
+        },
+        "4": {
+          "overlap_mm3": 0.0,
+          "button_gap": 6.0,
+          "size_mm": [
+            265.4715,
+            139.7,
+            78.3877
+          ]
+        },
+        "5": {
+          "overlap_mm3": 0.0,
+          "button_gap": 6.0,
+          "size_mm": [
+            265.1596,
+            139.7,
+            81.8437
+          ]
+        },
+        "6": {
+          "overlap_mm3": 0.0,
+          "button_gap": 6.0,
+          "size_mm": [
+            264.7669,
+            139.7,
+            85.2912
+          ]
+        },
+        "7": {
+          "overlap_mm3": 0.0,
+          "button_gap": 6.0,
+          "size_mm": [
+            264.2936,
+            139.7,
+            88.7292
+          ]
+        },
+        "8": {
+          "overlap_mm3": 0.0,
+          "button_gap": 6.0,
+          "size_mm": [
+            263.7397,
+            139.7,
+            92.1566
+          ]
+        },
+        "9": {
+          "overlap_mm3": 0.0,
+          "button_gap": 6.0,
+          "size_mm": [
+            263.1055,
+            139.7,
+            95.5724
+          ]
+        },
+        "10": {
+          "overlap_mm3": 0.0,
+          "button_gap": 6.0,
+          "size_mm": [
+            262.3912,
+            139.7,
+            98.9755
+          ]
+        },
+        "11": {
+          "overlap_mm3": 0.0,
+          "button_gap": 6.0,
+          "size_mm": [
+            261.5969,
+            139.7,
+            102.3649
+          ]
+        },
+        "12": {
+          "overlap_mm3": 0.0,
+          "button_gap": 6.0,
+          "size_mm": [
+            260.723,
+            139.7,
+            105.7396
+          ]
+        },
+        "13": {
+          "overlap_mm3": 0.0,
+          "button_gap": 6.0,
+          "size_mm": [
+            259.7696,
+            139.7,
+            109.0985
+          ]
+        },
+        "14": {
+          "overlap_mm3": 0.0,
+          "button_gap": 5.6503,
+          "size_mm": [
+            258.7371,
+            139.7,
+            112.4406
+          ]
+        },
+        "15": {
+          "overlap_mm3": 0.0,
+          "button_gap": 4.49462,
+          "size_mm": [
+            257.6258,
+            139.7,
+            115.765
+          ]
+        }
+      },
+      "assumption": "Pull catch outward through initial 3 degrees. 1 degree samples, not a flex simulation."
+    },
+    "battery": {
+      "status": "passed",
+      "up_back_right_mm": [
+        3.25,
+        4.17612,
+        1.47354,
+        3.25,
+        4.17612,
+        1.47354
+      ],
+      "scope": "Both cell sweeps against prints and raised panel only. Check spring release and fingers by hand."
+    },
+    "selector": {
+      "status": "passed",
+      "gap_mm": 0.70711
+    },
+    "rotation": {
+      "status": "passed",
+      "wheel_nominal_and_inward_float_mm": {
+        "(-1, 25)": [
+          1.50246,
+          1.48236
+        ],
+        "(-1, 185)": [
+          0.95,
+          0.75
+        ],
+        "(1, 25)": [
+          1.50246,
+          1.48236
+        ],
+        "(1, 185)": [
+          0.95,
+          0.75
+        ]
+      },
+      "gear_print_mm": [
+        7.75227,
+        1.0
+      ]
+    },
+    "motor_strap": {
+      "status": "passed",
+      "frame_gaps_mm": [
+        0.37031,
+        4.25,
+        0.55,
+        4.25,
+        0.55,
+        4.25
+      ]
+    },
+    "wire": {
+      "status": "passed",
+      "gaps_mm": {
+        "3": 0.20937,
+        "3.5": 0.70937,
+        "4": 1.20937,
+        "5": 2.20937,
+        "7.5": 4.70937,
+        "10": 5.2375,
+        "12.5": 2.7375,
+        "15": 0.2375
+      },
+      "pitch_deg": -0.17905393024978633
+    },
+    "tow": {
+      "status": "passed",
+      "gap_mm": 0.98134,
+      "offset": 36,
+      "scope": "Free line beyond lip, flat and raised. Knot, yaw and loaded contact require track tests."
+    },
+    "joint": {
+      "status": "passed",
+      "max_error": 0.0
+    }
+  },
+  "warnings": [],
+  "printed_g": {
+    "Compact spine": 58.74795406950478,
+    "Open carrier": 7.523491786222137,
+    "Motor slide": 2.812620782816908,
+    "Left skin": 14.296803869742748,
+    "Right skin": 14.489812554342699,
+    "Wedge - Guide Follower:1": 1.3642683526445307,
+    "Wedge - Nose:1": 21.737149464980657,
+    "Wedge - Guide Follower:2": 1.3642683526445307
+  },
+  "old_pla_g": 148.57788491156379,
+  "total_pla_g": 122.33636923289899,
+  "finishes": {
+    "Compact spine": [
+      "Compact Reference Chassis",
+      "Reference Hinge Blue"
+    ],
+    "Open carrier": [
+      "Compact Silver body"
+    ],
+    "Motor slide": [
+      "Reference Hinge Blue"
+    ],
+    "Left skin": [
+      "Compact Dark glass",
+      "Compact Silver body",
+      "Compact Wheel arch graphite"
+    ],
+    "Right skin": [
+      "Compact Dark glass",
+      "Compact Silver body",
+      "Compact Wheel arch graphite"
+    ]
+  },
+  "balance": {
+    "grams": 346.84,
+    "front_pct": 41.65,
+    "rear_pct": 58.35,
+    "assumptions": "Flat. Solid PLA moments and kit mass estimates at envelope centers. No wires, hardware, adhesive or infill correction.",
+    "grams_x_mm": {
+      "Ray Catcher solar panel:1": [
+        90,
+        118.0
+      ],
+      "BH321 Battery Holder:1": [
+        10,
+        120.5
+      ],
+      "AA cell A:1": [
+        23,
+        120.65
+      ],
+      "AA cell B:1": [
+        23,
+        120.65
+      ],
+      "Mabuchi Motor:1": [
+        28,
+        169.120314
+      ],
+      "Motor Shaft 2mm:1": [
+        1,
+        169.120314
+      ],
+      "10T pinion - reference:1": [
+        0.4,
+        169.1203145
+      ],
+      "40T gear - reference:1": [
+        3,
+        185.0
+      ],
+      "Pitsco Rear Axle Metal:1": [
+        8.7,
+        185.0
+      ],
+      "Pitsco Front Axle Metal:1": [
+        8.7,
+        25.0
+      ],
+      "Front left nylon sleeve:1": [
+        0.7,
+        25.0
+      ],
+      "Front right nylon sleeve:1": [
+        0.7,
+        25.0
+      ],
+      "Rear left nylon sleeve:1": [
+        0.7,
+        185.0
+      ],
+      "Rear right nylon sleeve:1": [
+        0.7,
+        185.0
+      ],
+      "Pitsco Rear Wheel:1": [
+        7,
+        185.0
+      ],
+      "Left tread - reference:1": [
+        1.2,
+        185.0
+      ],
+      "Pitsco Rear Wheel2:1": [
+        7,
+        185.0
+      ],
+      "Right tread - reference:1": [
+        1.2,
+        185.0
+      ],
+      "Pitsco Front Wheel1:1": [
+        2,
+        25.0
+      ],
+      "Pitsco Front Wheel2:1": [
+        2,
+        25.0
+      ],
+      "SPDT SS12F15:1": [
+        2,
+        145.833554
+      ],
+      "PBS110 Start Button:1": [
+        3.5,
+        207.1
+      ],
+      "Wedge - Guide Follower:1": [
+        1.3642683526445307,
+        14.999879278490715
+      ],
+      "Wedge - Nose:1": [
+        21.737149464980657,
+        35.00407828814233
+      ],
+      "Wedge - Guide Follower:2": [
+        1.3642683526445307,
+        194.99987927849074
+      ],
+      "Compact spine:1": [
+        58.74795406950478,
+        106.49375109080991
+      ],
+      "Open carrier:1": [
+        7.523491786222137,
+        128.5922999634138
+      ],
+      "Motor slide:1": [
+        2.812620782816908,
+        168.56305967079487
+      ],
+      "Left skin:1": [
+        14.296803869742748,
+        108.65512855641666
+      ],
+      "Right skin:1": [
+        14.489812554342699,
+        109.15034033976889
+      ]
+    }
+  },
+  "assembly": "Wedge XL - Assembly",
+  "version": 12,
+  "original": 11,
+  "files": {
+    "Chassis_with_captive_carrier": {
+      "size_mm": [
+        218.0,
+        132.17,
+        56.125
+      ],
+      "volume_cm3": 53.44471439977977,
+      "solids": 2
+    },
+    "Motor_slide": {
+      "size_mm": [
+        29.32,
+        39.0,
+        15.7
+      ],
+      "volume_cm3": 2.268242566787829,
+      "solids": 1
+    },
+    "Test_hinge": {
+      "size_mm": [
+        22.4,
+        32.6,
+        15.2
+      ],
+      "volume_cm3": 2.4985330569581548,
+      "solids": 2
+    },
+    "Side_Left": {
+      "size_mm": [
+        206.0,
+        47.3,
+        4.4
+      ],
+      "volume_cm3": 11.529680540115077,
+      "solids": 1
+    },
+    "Side_Right": {
+      "size_mm": [
+        206.0,
+        47.3,
+        4.4
+      ],
+      "volume_cm3": 11.68533270511508,
+      "solids": 1
+    },
+    "Guide_Follower": {
+      "solids": 1,
+      "volume_cm3": 1.1002164134230086
+    },
+    "Nose": {
+      "solids": 1,
+      "volume_cm3": 17.529959245952142
+    }
+  },
+  "mesh": {
+    "Chassis_with_captive_carrier": {
+      "status": "passed",
+      "faces": 21054,
+      "shells": 2,
+      "invalid_edges": 0,
+      "degenerate": 0,
+      "volume_delta_pct": 3e-05,
+      "bed_contact_mm2": 50.0,
+      "centroid_x_mm": 102.0022759987508
+    },
+    "Motor_slide": {
+      "status": "passed",
+      "faces": 2236,
+      "shells": 1,
+      "invalid_edges": 0,
+      "degenerate": 0,
+      "volume_delta_pct": 0.00168,
+      "bed_contact_mm2": 1053.1,
+      "centroid_x_mm": 14.26306923558568
+    },
+    "Test_hinge": {
+      "status": "passed",
+      "faces": 7060,
+      "shells": 2,
+      "invalid_edges": 0,
+      "degenerate": 0,
+      "volume_delta_pct": 0.00897,
+      "bed_contact_mm2": 163.0,
+      "centroid_x_mm": 16.870403773632162
+    },
+    "Side_Left": {
+      "status": "passed",
+      "faces": 236,
+      "shells": 1,
+      "invalid_edges": 0,
+      "degenerate": 0,
+      "volume_delta_pct": 2e-05,
+      "bed_contact_mm2": 5881.64,
+      "centroid_x_mm": 104.65511786101064
+    },
+    "Side_Right": {
+      "status": "passed",
+      "faces": 168,
+      "shells": 1,
+      "invalid_edges": 0,
+      "degenerate": 0,
+      "volume_delta_pct": 2e-05,
+      "bed_contact_mm2": 5958.52,
+      "centroid_x_mm": 105.15033118164668
+    },
+    "Guide_Follower": {
+      "status": "passed",
+      "faces": 36072,
+      "shells": 1,
+      "invalid_edges": 0,
+      "degenerate": 0,
+      "volume_delta_pct": 0.01735,
+      "bed_contact_mm2": 79.13,
+      "centroid_x_mm": 11.04442864798022
+    },
+    "Nose": {
+      "status": "passed",
+      "faces": 140,
+      "shells": 1,
+      "invalid_edges": 0,
+      "degenerate": 0,
+      "volume_delta_pct": 1e-05,
+      "bed_contact_mm2": 10034.48,
+      "centroid_x_mm": 41.00834411434121
+    }
+  },
+  "mass_basis": "solid PLA, 1.24 g/cm3, no hardware",
+  "archive": "Portable Fusion trial with internalized references. Cloud assembly retains linked nose and guides.",
+  "review": "Closed and open views from assembly. Panel-hidden views from geometrically matched trial.",
+  "sha256": {
+    "Wedge_XL_compact.f3d": "3ec0240726e3b88dd1aed702fde8ba34b821487b4f35611f47e639a64952b2c9",
+    "Side_Left.stl": "26016665298f07d9190fba821af5ba9ee31964b11a9207b76ec85d2351693c7b",
+    "Nose.stl": "aee2245bd135a567ee8a451407879ea0255e38d368a280b1d522ccf7c134aff9",
+    "Side_Right.stl": "cc39c4e13a97292b5cf844737edc63ed6edd7daf5a19be071fcd3b4086dac04d",
+    "Guide_Follower.stl": "e14253d969a2e3337e74ed0252f0dba486a6fc487efd5ef3277241bc2d4b02a6",
+    "Test_hinge.stl": "5bf1422292cf6ef39e52d2efd1749c7bda0d5b0d8a2bf0e6f9d9caddcb6961e0",
+    "Chassis_with_captive_carrier.stl": "338093c06b399b5d40a0c04083566dacf784ef9eeeedc343e654f1f8c4a7dafe",
+    "Motor_slide.stl": "931cd9e40289c4e8efe784615b56f0a4f752c26d9c04db7bf40f3f2fe91d7e2b",
+    "raised-iso.png": "5b7ccd84d7316021eaa76316a82f49a5a6ce0990a73f428a5eb9d215b21badf1",
+    "panel-hidden-side.png": "c9e0f0e848c21fc9032bb5310dc370d4550462e1dd79fe61de738f0ad4f08219",
+    "side.png": "e51fc6c1d1fd46dcc45727a1cdf44433cd9788d963b7bf9d704d726afe19a023",
+    "panel-hidden-front.png": "1aa1630ebaaba78dc93d0a9acaa958dd11bf12fa4b701fe9d62b9fb2fd49f6f0",
+    "raised-top.png": "08cb648a18b8eab2d3c2e1c0ee23d65ea0d3a983e8edc792cea6a1b5c9302f6d",
+    "panel-hidden-top.png": "3a87ae492729fdbb46dbb8489fb44c570d62f37406caf5b160312283b697336b",
+    "top.png": "999217ec4590b258ac5130b521be642ccd2c0435a88c0bd96902716c9d132c4a",
+    "raised-front.png": "b63cb33828891b229c3f0e3004b720c2e906e41cd8f23e59226f21b9090802fb",
+    "raised-side.png": "3eeb55e588030ad441bfef9c22c0f008adc90b258be435253d235b6dd9f9bdf6",
+    "panel-hidden-iso.png": "340acb918acbbecafce358a9b2aa810823989907f8db2170a5555dfb08b2de81",
+    "iso.png": "bbdbf31f54d2bccc2ad3fca9afc04808045b4afac32e8811b1f82d1ba7add1fe",
+    "front.png": "29a403eeb9082926af4577fb769bf640eba0633b39534caa528a7355e0403ab5"
+  }
+}
