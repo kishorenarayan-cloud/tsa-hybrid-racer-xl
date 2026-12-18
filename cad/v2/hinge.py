@@ -1,5 +1,5 @@
 """Opposing tapered pintles, paired stop sectors and a perimeter-only solar seat."""
-def hinge(s):
+def hinge(s, joint_only=False):
     h=s['v2']['hinge']
     x,z=h['pivot_x'],h['pivot_z']
     g,r,R=h['clearance'],h['pin_d']/2,h['barrel_r']
@@ -56,6 +56,14 @@ def hinge(s):
     for sign in (-1,1):
         y=sign*h['deck_y']
         join(deck,box(x-depth,x+depth,y-h['post_w']/2,y+h['post_w']/2,h['post_base_z'],top))
+    if joint_only:
+        assert n==3
+        fixed,rotor=make_joint(0)
+        join(deck,*fixed)
+        base=beam(reach+w)
+        join(base,*fixed)
+        leaf=join(copy(rotor),box(x-h['coupon_length'],x,-half,half,z-h['coupon_pad_t']/2,z+h['coupon_pad_t']/2))
+        return dict(deck=deck,rotor=rotor,coupon_base=base,coupon_leaf=leaf)
     panel=s['manufacturer_nominals']['solar_panel']
     L,W,_=panel['lwh_mm']
     left=h['panel_center_x']-L/2
